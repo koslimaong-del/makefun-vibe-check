@@ -10,12 +10,12 @@ bounty, $2.00 in USDC.
 
 ## The line
 
-> My codebase gives off the vibe of a garage sale run by a hoarder who labels every box 'important, do not delete'.
+> My codebase gives off the vibe of a repo where a variable called temp, born in 2021, now runs payroll.
 
-113 characters, one line. It names the vibe every real codebase gives off:
-nothing is ever thrown away, everything is "important", and nobody remembers
-why — funny because it is true of almost every project that has lived past
-its first year.
+102 characters, one line. It names one specific artifact — a variable called
+temp, born in 2021 — with an absurd consequence: it now runs payroll. Funny
+because it is specific and true, and it bends the legacy-code cliché into a
+named variable instead of a mood.
 
 ## How it works
 
